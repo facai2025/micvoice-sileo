@@ -1,0 +1,71 @@
+Package: com.micvoice.tweak
+Name: MicVoice (RootHide)
+Version: 0.1.0
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit
+Maintainer: MicVoice
+Author: MicVoice
+Installed-Size: 207
+Description: 本地音频注入系统麦克风的越狱插件（独立实现，功能对标 SideVoice）
+Filename: debs/MicVoice_0.1.0_iphoneos-arm64e_RootHide.deb
+Size: 41592
+MD5sum: 0f7cd1040d4f35076206358f1c40aa5b
+SHA1: 60925811f49110046f9bc93376ad62e9b815058b
+SHA256: 90eb3827acaae2738e2d21d890313d8cd166d8056d93aaed41e440e73f3ce833
+SHA512: b659e60f80e5122b86088ce97f4a094cb9ccc0bf430576114fc0f8172dd9afedabae15ea9415274496fab5812821ede77a941cf194c9c29212074d38bf61a951
+Icon: icons/micvoice.png
+
+Package: com.micvoice.tweak
+Name: MicVoice (Rootless)
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit
+Maintainer: MicVoice
+Author: MicVoice
+Installed-Size: 207
+Description: 本地音频注入系统麦克风的越狱插件（独立实现，功能对标 SideVoice）
+Filename: debs/MicVoice_0.1.0_iphoneos-arm64_Rootless.deb
+Size: 41324
+MD5sum: 2e8fc3c0441bad93d673e1bb9d9b0cfd
+SHA1: 675ea34d9f2a6582485b913bbdeab539770b8592
+SHA256: d988e37ee23fce8c157bb453ce271619f5ec12d4d9b1eac7b040c51b332f2b10
+SHA512: 5282080bcfa27eaf9505fe446bad8a186779a13673fe1c30a1d19e97b12614d2877191a81702f5e9334b3ee728d0a2774dd9c0d6613285f30c42095847c0e492
+Icon: icons/micvoice.png
+
+Package: com.micvoice.ui
+Name: MicVoice UI (RootHide)
+Version: 0.1.1
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Depends: com.micvoice.tweak (>= 0.1.0), mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader
+Maintainer: MicVoice
+Author: MicVoice
+Installed-Size: 494
+Description: 悬浮球 + 设置页追加包（实验性，需先安装 MicVoice 核心插件）：在系统设置中增加 MicVoice 入口，可直接打开曲库控制台（无需输入 IP）；并提供可拖动的悬浮球快捷控制。
+Filename: debs/MicVoiceUI_0.1.1_iphoneos-arm64e_RootHide.deb
+Size: 104264
+MD5sum: d27cdd913a58f715d746a08bcc2a6e2b
+SHA1: 03de822e999ef4074199c6256e3b334f2603be71
+SHA256: a881b03e3ce94762c731bce7aac0d0c843f18a3cb89b4b34a9993ba39e0ce064
+SHA512: 3b91a98e7c266e9083ee163b084323581f6e8ced8bd28595655aff53feab5beae9f5d21ce7c6d2ce0c5eb2a791ab628a871ae7d596dc6b4c99f896d1aab16399
+Icon: icons/micvoice.png
+
+Package: com.micvoice.ui
+Name: MicVoice UI (Rootless)
+Version: 0.1.1
+Architecture: iphoneos-arm64
+Section: Tweaks
+Depends: com.micvoice.tweak (>= 0.1.0), mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader
+Maintainer: MicVoice
+Author: MicVoice
+Installed-Size: 494
+Description: 悬浮球 + 设置页追加包（实验性，需先安装 MicVoice 核心插件）：在系统设置中增加 MicVoice 入口，可直接打开曲库控制台（无需输入 IP）；并提供可拖动的悬浮球快捷控制。
+Filename: debs/MicVoiceUI_0.1.1_iphoneos-arm64_Rootless.deb
+Size: 104300
+MD5sum: 4de1ee9108a23987e3e409c75617630e
+SHA1: c79f77cb484be9a0061a412a4952fe4397b1fb41
+SHA256: 9d25aea41e4206fbc8ebd8dfb1a3fb441c50937b51441b2394252a205b5e9b0a
+SHA512: a4b44d9bb992028b4993031fdf02bad03764068ae19cce6ae6c6004468047744100362c5f2c524a36ed2e5213d978502f9cc32a033b84ee928757123b31ca62b
+Icon: icons/micvoice.png
