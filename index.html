@@ -37,6 +37,12 @@ h2{font-size:17px;margin:0 0 8px}
 </p>
 </div>
 <div class="card">
+<h2>MomoBless</h2>
+<p class="muted"><strong>MomoBless (RootHide)</strong> 0.4.9 — 陌陌祝福群发（文字/图片，隐根）<br>
+<strong>MomoBless (Rootless)</strong> 0.4.9 — 陌陌祝福群发（文字/图片，无根）<br><br>
+本源的 MicVoice 和 MomoBless 包会一起刷新；在 Sileo 中刷新本源后即可看到 MomoBless。</p>
+</div>
+<div class="card">
 <h2>说明</h2>
 <p class="muted">这是独立实现，不包含 SideVoice 的代码或激活系统。0.2.2 核心包支持全局注入所有加载 UIKit 的 App（不再需要逐个 App 加白名单），接管 AudioUnitRender 与 AudioQueue 录音链路，支持微信语音长按导入、本地监听试听；在微信或陌陌聊天页使用悬浮球播放时，会自动按住/松开“按住说话”，播放结束或点停止时同步结束录音。需要目标 App 位于前台并停留在聊天输入界面（微信会自动切到按住说话模式；陌陌请先切到按住说话）。</p>
 <p class="muted"><strong>0.2.2 修复：</strong>陌陌发送语音开头残留真实麦克风原声与卡顿；陌陌录音引擎首个音频回调到达前会残留原声，本版已缩短陌陌输入缓冲区并从源音频首帧注入。播放结束后自动按住说话会同步停止，过期通知不会再误触录制。</p>
