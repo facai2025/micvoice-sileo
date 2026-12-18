@@ -1,37 +1,37 @@
 Package: com.micvoice.tweak
 Name: MicVoice (RootHide)
-Version: 0.1.3
+Version: 0.1.4
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
 Maintainer: MicVoice
 Author: MicVoice
-Installed-Size: 549
-Description: 全局虚拟麦克风越狱插件（独立实现）：注入所有 UIKit App 的 AudioUnit/AudioQueue 录音链路，支持混音/纯音乐、侧链闪避、曲库、本地监听试听、微信语音长按导入
-Filename: debs/MicVoice_0.1.3_iphoneos-arm64e_RootHide.deb
-Size: 143798
-MD5sum: 9185915bbbac97ea6d706deaba6866c2
-SHA1: 270f0a29923b11d17d1f1c3649a08ed25d3dc806
-SHA256: c6c7869a10adf95a9b373144b4170068a38a1fde43bbed2ae2b91dc536c19dce
-SHA512: 8e7e1a70697b1f4300b22778d8f4bdfe04585368966f6c1f844815eea72099ca0bfb58d03195f9a0ba95c22fa40e3b2e30ff4937a86956f5138008cce19c22ff
+Installed-Size: 607
+Description: 全局虚拟麦克风越狱插件（独立实现）：注入所有 UIKit App 的 AudioUnit/AudioQueue 录音链路，支持混音/纯音乐、侧链闪避、曲库、本地监听试听、微信语音长按导入；播放/停止时自动触发微信/陌陌按住说话
+Filename: debs/MicVoice_0.1.4_iphoneos-arm64e_RootHide.deb
+Size: 167502
+MD5sum: 7f00678df447853e11be26209f804630
+SHA1: b1295cf580b26b97eeb4454303154cfdb81088b1
+SHA256: 5450a44e8ed4e72c557c0548bf1d527945deb1215a190dd02919a9f8e7ef4467
+SHA512: 635c8f7117e535f0cf443a3bdafebdbcbea8d4251aa008b83660be414b322025b00f510ffd6effafd73518d0c254719c8954df737704be204ab87f68f031153e
 Icon: icons/micvoice.png
 
 Package: com.micvoice.tweak
 Name: MicVoice (Rootless)
-Version: 0.1.3
+Version: 0.1.4
 Architecture: iphoneos-arm64
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
 Maintainer: MicVoice
 Author: MicVoice
-Installed-Size: 549
-Description: 全局虚拟麦克风越狱插件（独立实现）：注入所有 UIKit App 的 AudioUnit/AudioQueue 录音链路，支持混音/纯音乐、侧链闪避、曲库、本地监听试听、微信语音长按导入
-Filename: debs/MicVoice_0.1.3_iphoneos-arm64_Rootless.deb
-Size: 143542
-MD5sum: 61abd615f4d63b267d37c02c24f6c5c0
-SHA1: c20dc5b6019348a6e8777056b3fb0d32c7aec0c4
-SHA256: c6cdd01ead88561f13d4258bdc5b97052efec0c4bce72fdc71b02bdd986da782
-SHA512: 151cd5cfedc97313cf64479734a5fbe406d8c8445cdbfbf607db84c28eb281b534224932f450d191d9af8dc813b79ddf2e54eec43e25b3ed4e6fb882bdcac9c5
+Installed-Size: 607
+Description: 全局虚拟麦克风越狱插件（独立实现）：注入所有 UIKit App 的 AudioUnit/AudioQueue 录音链路，支持混音/纯音乐、侧链闪避、曲库、本地监听试听、微信语音长按导入；播放/停止时自动触发微信/陌陌按住说话
+Filename: debs/MicVoice_0.1.4_iphoneos-arm64_Rootless.deb
+Size: 167246
+MD5sum: d94836bf344280790e0d9e6f9c833ff3
+SHA1: 29aff893b553ef46e021b241eed7d0bf8ed9e5ef
+SHA256: e04f43965d299696690a697a89cb87da0e712cf55b94c853d03acd8c10353e6b
+SHA512: ea91e7b7828731fdffc927b09693c9130359da6c0542dd1bf03c7c2da23f94b503901d32da4919e4c16ab575fd1b8fd3236b92954e7f2bb0ed2ab78b9f314e9e
 Icon: icons/micvoice.png
 
 Package: com.micvoice.ui
