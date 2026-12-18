@@ -1,37 +1,37 @@
 Package: com.micvoice.tweak
 Name: MicVoice (RootHide)
-Version: 0.1.1
+Version: 0.1.2
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
 Maintainer: MicVoice
 Author: MicVoice
-Installed-Size: 388
-Description: 本地音频注入系统麦克风的越狱插件（独立实现，功能对标 SideVoice），支持微信语音长按导入
-Filename: debs/MicVoice_0.1.1_iphoneos-arm64e_RootHide.deb
-Size: 114764
-MD5sum: 9a7556d87709aef84037322c362f7cfe
-SHA1: a4ac6d86b93f22578e77d41753188745a06f4a62
-SHA256: 8831f934e0afeb8e61aa357c255297c62baf4005c45e3c4ecfe2d426053bc6d3
-SHA512: 863018b691e79823f23f117b255301253da1d71d0696d50a3277e31bea15fd6326a78d1e410bceb4082953640e78d4e487f8391573f7024d0be20618b34f7041
+Installed-Size: 404
+Description: 本地音频注入系统麦克风的越狱插件（独立实现，功能对标 SideVoice），支持微信语音长按导入；0.1.2 增加 AudioQueue 录音链路注入
+Filename: debs/MicVoice_0.1.2_iphoneos-arm64e_RootHide.deb
+Size: 115980
+MD5sum: 76900cbcb96ea34dd6722456b81530d6
+SHA1: d178e1438cbe306f6ee60930bd3981d5c9d636d7
+SHA256: 875524c7fe8513bb3ded057d2c0c05ca8843b65159324950f0b548d63113caec
+SHA512: c573a42b5a45ba82015b2ec5690e70110ae14942e60ad4b1ed7e86bcce35c6a83842c6d539484c5de34616f118d8e590213f1caaf683d5be8b80cee9f7eb9121
 Icon: icons/micvoice.png
 
 Package: com.micvoice.tweak
 Name: MicVoice (Rootless)
-Version: 0.1.1
+Version: 0.1.2
 Architecture: iphoneos-arm64
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
 Maintainer: MicVoice
 Author: MicVoice
-Installed-Size: 388
-Description: 本地音频注入系统麦克风的越狱插件（独立实现，功能对标 SideVoice），支持微信语音长按导入
-Filename: debs/MicVoice_0.1.1_iphoneos-arm64_Rootless.deb
-Size: 114510
-MD5sum: ed665dec91b82e1879155872b4e6f15c
-SHA1: b429f9daed4489f53691a079bc903c4a4cc52caa
-SHA256: 39861f7fe99e6032d069909188646cdb560530340a48b164a1431db0c2738c8a
-SHA512: 0ef17027c584c0befc5c6c0d8a72583fc48b68b9f06d4af6faef3cf040ad3119318c1a6716c4e47f36512187d1c3633eab4eaaa417306b5547674584c5d335d9
+Installed-Size: 404
+Description: 本地音频注入系统麦克风的越狱插件（独立实现，功能对标 SideVoice），支持微信语音长按导入；0.1.2 增加 AudioQueue 录音链路注入
+Filename: debs/MicVoice_0.1.2_iphoneos-arm64_Rootless.deb
+Size: 115738
+MD5sum: 681092161491501d975cb488d94f6f96
+SHA1: 4fd01030a910bfd19b94a005c7e791efdd9aea35
+SHA256: f289a636cf793feb30f3775c8a6781e2317f6ea565288023fafcbbaa5332a83a
+SHA512: 98313c7818b3d7a10926fb4b1facc48b933dcfd53464f24b22c92f268523359830e07a78669ee0462f338926ee23e49df9f1d9d8f5b3349224586abd9042fb86
 Icon: icons/micvoice.png
 
 Package: com.micvoice.ui
