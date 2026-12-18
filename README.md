@@ -8,9 +8,9 @@ GitHub Pages 源地址：<https://facai2025.github.io/micvoice-sileo/>
 
 - `MicVoice (RootHide)` 0.1.0 — 核心虚拟麦克风插件
 - `MicVoice (Rootless)` 0.1.0 — 核心虚拟麦克风插件
-- `MicVoice UI (RootHide)` 0.1.1 — 悬浮球 + 系统设置入口
-- `MicVoice UI (Rootless)` 0.1.1 — 悬浮球 + 系统设置入口
+- `MicVoice UI (RootHide)` 0.1.2 — 悬浮球 + 设置页（快捷控制/音量/闪避）
+- `MicVoice UI (Rootless)` 0.1.2 — 悬浮球 + 设置页（快捷控制/音量/闪避）
 
-核心包与可选 UI 包都对应两种越狱类型。安装/升级 UI 包后需要注销/重启，随后可在 **设置 → MicVoice** 打开入口（无需输入 IP）。
+核心包与可选 UI 包都对应两种越狱类型。安装/升级 UI 包后需要注销/重启，随后可在 **设置 → MicVoice** 打开入口：可直接播放/停止、切换混音/纯音乐、调整音乐/麦克风音量、自动闪避、闪避阈值/比例和循环；曲库上传/管理在控制台里（设置页按钮会跳转到 Safari 打开，无须输入 IP）。
 
 本仓库只包含 Sileo/APT 静态源文件；`index.html` 是源主页。
