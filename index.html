@@ -29,8 +29,8 @@ h2{font-size:17px;margin:0 0 8px}
 <div class="card">
 <h2>当前包含</h2>
 <p class="muted">
-<strong>MicVoice (RootHide)</strong> 0.2.2 — 全局虚拟麦克风核心包（隐根；所有 UIKit App 自动注入，含微信语音长按导入、本地监听试听、微信/陌陌自动按住说话）<br>
-<strong>MicVoice (Rootless)</strong> 0.2.2 — 全局虚拟麦克风核心包（Dopamine 无根；所有 UIKit App 自动注入，含微信语音长按导入、本地监听试听、微信/陌陌自动按住说话）<br>
+<strong>MicVoice (RootHide)</strong> 0.2.3 — 全局虚拟麦克风核心包（隐根；所有 UIKit App 自动注入，含微信语音长按导入、本地监听试听、微信/陌陌自动按住说话）<br>
+<strong>MicVoice (Rootless)</strong> 0.2.3 — 全局虚拟麦克风核心包（Dopamine 无根；所有 UIKit App 自动注入，含微信语音长按导入、本地监听试听、微信/陌陌自动按住说话）<br>
 <strong>MicVoice UI (RootHide)</strong> 0.1.4 — 可选：悬浮球 + 设置页（播放/音量/闪避/本地监听）<br>
 <strong>MicVoice UI (Rootless)</strong> 0.1.4 — 可选：悬浮球 + 设置页（播放/音量/闪避/本地监听）<br><br>
 先安装与你越狱类型对应的核心包；如果需要悬浮球或设置入口，再安装对应的 UI 包。UI 包依赖核心包和 PreferenceLoader，安装后需要注销/重启一次（或在 Sileo 里点 Respring）才能加载新组件。加载后打开 <b>设置 → MicVoice</b>，即可在设置页里直接播放/停止、切换模式，并一键打开曲库控制台（不需要输入 IP）。
@@ -46,6 +46,7 @@ h2{font-size:17px;margin:0 0 8px}
 <h2>说明</h2>
 <p class="muted">这是独立实现，不包含 SideVoice 的代码或激活系统。0.2.2 核心包支持全局注入所有加载 UIKit 的 App（不再需要逐个 App 加白名单），接管 AudioUnitRender 与 AudioQueue 录音链路，支持微信语音长按导入、本地监听试听；在微信或陌陌聊天页使用悬浮球播放时，会自动按住/松开“按住说话”，播放结束或点停止时同步结束录音。需要目标 App 位于前台并停留在聊天输入界面（微信会自动切到按住说话模式；陌陌请先切到按住说话）。</p>
 <p class="muted"><strong>0.2.2 修复：</strong>陌陌发送语音开头残留真实麦克风原声与卡顿；陌陌录音引擎首个音频回调到达前会残留原声，本版已缩短陌陌输入缓冲区并从源音频首帧注入。播放结束后自动按住说话会同步停止，过期通知不会再误触录制。</p>
+<p class="muted"><strong>0.2.3 修复：</strong>陌陌自动按住说话在播放结束后会等源音频尾部全部注入再释放，解决“最后一秒没听到”；Web 控制台新增“陌陌尾音补偿”滑块（0–2000ms，默认 150ms）。</p>
 <p class="muted">可选的 MicVoice UI 0.1.4 追加包提供悬浮球和设置页。屏幕回放和更完整的原生曲库管理继续开发。</p>
 </div>
 </div>

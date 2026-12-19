@@ -1,37 +1,37 @@
 Package: com.micvoice.tweak
 Name: MicVoice (RootHide)
-Version: 0.2.2
+Version: 0.2.3
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
 Maintainer: MicVoice
 Author: MicVoice
-Installed-Size: 644
+Installed-Size: 646
 Description: 全局虚拟麦克风越狱插件（独立实现）：注入所有 UIKit App 的 AudioUnit/AudioQueue 录音链路，支持混音/纯音乐、侧链闪避、曲库、本地监听试听、微信语音长按导入；播放/停止时自动触发微信/陌陌按住说话
-Filename: debs/MicVoice_0.2.2_iphoneos-arm64e_RootHide.deb
-Size: 183888
-MD5sum: 62e0cbe253e283a150a409e72f4b9f0e
-SHA1: f61bc55574c85cf3c13b61a62126c3356038ff64
-SHA256: 373a38046e3d302d0519da967d5373646af3fbe2ed594fed3f711dd4add3fd87
-SHA512: a3f063fe6aa0cf6e6c561b48956a7d5867b5edea4dcde3aaa64170493988a4bab64b236ce3f6af6c3242312c2bb9ed18316a7e4b2a2639c451299c33fa1e6cce
+Filename: debs/MicVoice_0.2.3_iphoneos-arm64e_RootHide.deb
+Size: 187816
+MD5sum: d044f875fb59bbf8b13e3fadd0f90bff
+SHA1: d9ad6b2386821984d767ec21549c9e89d9af2900
+SHA256: 3cb791403f1acdca2a01891adc4758a7326a9b8f912558919dcd67d3dcb82ca2
+SHA512: 7c217d976475d8204c2befe619f14ae42929f9e945657398f3bb04a2c707a1c5ed7e57b83add7b3b39da58fdbb2568c7bff0f92a4bbedf32b404a72c1c9937e0
 Icon: icons/micvoice.png
 
 Package: com.micvoice.tweak
 Name: MicVoice (Rootless)
-Version: 0.2.2
+Version: 0.2.3
 Architecture: iphoneos-arm64
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
 Maintainer: MicVoice
 Author: MicVoice
-Installed-Size: 644
+Installed-Size: 646
 Description: 全局虚拟麦克风越狱插件（独立实现）：注入所有 UIKit App 的 AudioUnit/AudioQueue 录音链路，支持混音/纯音乐、侧链闪避、曲库、本地监听试听、微信语音长按导入；播放/停止时自动触发微信/陌陌按住说话
-Filename: debs/MicVoice_0.2.2_iphoneos-arm64_Rootless.deb
-Size: 183628
-MD5sum: 220c5f610bba5967682ba21bb540307b
-SHA1: 470ad766ae1712d7004934d42a5294ecc2b93d75
-SHA256: 9541f4238f5e1ae31da71ee6982c98e99f30ad4cdbfeb69e82f0a85380cd61eb
-SHA512: f3d7bb1059bf4b20a67dab8413ea589a875cfbc50a1161893ecd8e8c15d1bbe6f7d23205b83b19bd0d928d1511800422e8d3e13387d95ee6b2685f082de7a2a0
+Filename: debs/MicVoice_0.2.3_iphoneos-arm64_Rootless.deb
+Size: 187554
+MD5sum: 313c77972e5b567fce973550a869d3c3
+SHA1: 169970baa82927a81b79c8a74b83c49cb78b485c
+SHA256: 57e603f52e454d275a585ccddf5d1d483ee69d7446ce848a94cfaf5ed744fd7f
+SHA512: 5b9c34f8840a5624f760387a510e9e5a9b96501b6417d5662b8dde4ca38f33f18b245831d7d2e87cce088b93ccb5e55af7d67243a071596c2e2be5905e66c2ba
 Icon: icons/micvoice.png
 
 Package: com.micvoice.ui
